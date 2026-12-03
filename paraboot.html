@@ -447,14 +447,14 @@ nav { display: flex; gap: 30px; align-items: flex-start; }
     }
   </style>
   <style>
-    /* Même hauteur que la vidéo Lacoste (16:9 sur 960px max) ; la largeur suit le format de la vidéo (2700 / 2160) */
+    /* Même hauteur que la vidéo Lacoste (16:9 sur 960px max) ; vidéo Paraboot en 16:9 */
     :root {
       --ref-video-h: min(540px, calc((100vw - 40px) * 9 / 16));
-      --video-ratio: 2700 / 2160;
+      --video-ratio: 16 / 9;
     }
     main .video-wrapper .video-inner {
       height: var(--ref-video-h) !important;
-      width: calc(var(--ref-video-h) * 2700 / 2160) !important;
+      width: calc(var(--ref-video-h) * 16 / 9) !important;
       max-width: 100%;
       aspect-ratio: var(--video-ratio) !important;
       margin: 0 auto;
@@ -469,8 +469,13 @@ nav { display: flex; gap: 30px; align-items: flex-start; }
     }
     @media screen and (min-width: 769px) {
       main > h2, main > .description, main > .credits {
-        max-width: calc(var(--ref-video-h) * 2700 / 2160) !important;
+        max-width: calc(var(--ref-video-h) * 16 / 9) !important;
       }
+    }
+    @media screen and (max-width: 768px) {
+      main { padding-top: 130px !important; }
+      main > h2, main > .description, main > .credits { margin-left: 0 !important; width: 100%; }
+      main > h2 { margin-bottom: 8px !important; }
     }
   </style>
 </head>
