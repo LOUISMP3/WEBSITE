@@ -1,4 +1,5 @@
 const projectSequence = [
+  "paraboot.html",
   "kotoum.html",
   "merrachi.html",
   "forma.html",
