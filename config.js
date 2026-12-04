@@ -27,6 +27,7 @@ const shortFilmSequence = [
 const othersSequence = [
   "sean.html",
   "romsii.html",
+  "emirates.html",
   "dance-now.html",
   "heat.html",
   "hieroglyphe.html",
