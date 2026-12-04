@@ -15,6 +15,7 @@ const projectSequence = [
 ];
 
 const shortFilmSequence = [
+  "another-piece.html",
   "soldier.html",
   "fragments.html",
   "stillness.html",
