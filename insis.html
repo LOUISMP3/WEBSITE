@@ -449,7 +449,7 @@ nav { display: flex; gap: 30px; align-items: flex-start; }
   <style>
     /* Même hauteur que la vidéo Lacoste (16:9 sur 960px max) ; la largeur suit le format de la vidéo (2700 / 2160) */
     :root {
-      --ref-video-h: min(540px, calc((100vw - 40px) * 9 / 16));
+      --ref-video-h: min(540px, calc((100vw - 40px) * 9 / 16), calc(100vh - 350px));
       --video-ratio: 4 / 3;
     }
     main .video-wrapper .video-inner {
