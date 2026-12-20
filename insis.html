@@ -688,10 +688,7 @@ nav { display: flex; gap: 30px; align-items: flex-start; }
       v.querySelector('source').src = btn.dataset.src;
       v.load();
       if (p) { p.src = btn.dataset.poster; p.style.display = 'block'; }
-      v.play().then(() => {
-        if (b) b.style.display = 'none';
-        if (p) p.style.display = 'none';
-      }).catch(() => { if (b) b.style.display = 'block'; });
+      if (b) b.style.display = 'block';
     });
   });
 
